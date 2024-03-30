@@ -1,0 +1,5 @@
+**Role and certification definition**
+
+This course helps prepare students for the challenges of leading teams and organizations of all sizes. This includes the good with the bad and the misconceptions that many might have about being a Christian and a Christian leader. Although there are many theories covered in this short course, there is a lot more information that is available to you for free and we would remind you that, as in books like Acts 6:1-7, thoughtful discussion amongst members of a group and prayer are necessary when selecting whom you might want to represent you as either a business owner or a business leader within an organization. 
+
+We will try to address some of the resistance that you might meet by some that seek to challenge the underlying belief system, but remind you that as we see in James 1:12, “Blessed is the one who perseveres under trial because, having stood the test, that person will receive the crown of life that the Lord has promised to those who love him.”
